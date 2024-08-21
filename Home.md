@@ -1,0 +1,1 @@
+El siguiente documento busca explicar lo más detallado posible los aspectos técnicos relacionados con el desarrollo y mantenimiento del sistema, incluyendo detalles sobre la arquitectura de la aplicación, tecnologías empleadas, procedimientos de instalación, configuración y actualización. 
